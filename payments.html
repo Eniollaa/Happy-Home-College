@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payments - Happy Home Model College</title>
+    <meta name="description" content="Make secure online payments for school fees and other charges at Happy Home Model College.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(236,72,153,0.9) 0%, rgba(139,92,246,0.9) 100%);
+        }
+        .btn-primary {
+            background: linear-gradient(to right, #ec4899, #8b5cf6);
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        .form-input:focus {
+            border-color: #8b5cf6;
+            box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+        }
+        .payment-card {
+            transition: all 0.3s ease;
+        }
+        .payment-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-secondary flex items-center justify-center text-white font-bold">HH</div>
+                <span class="text-xl font-bold text-dark">Happy Home Model College</span>
+            </a>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="text-gray-600 hover:text-primary transition">Home</a>
+                <a href="about.html" class="text-gray-600 hover:text-primary transition">About Us</a>
+                <a href="admissions.html" class="text-gray-600 hover:text-primary transition">Admissions</a>
+                <a href="payments.html" class="text-primary font-medium">Payments</a>
+                <a href="results.html" class="text-gray-600 hover:text-primary transition">Results</a>
+            </div>
+            <a href="contact.html" class="hidden md:block bg-primary text-white px-4 py-2 rounded-full hover:bg-secondary transition">Contact Us</a>
+            <button id="mobile-menu-button" class="md:hidden text-gray-600">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white py-2 px-4 shadow-lg">
+            <a href="index.html" class="block py-2 text-gray-600 hover:text-primary transition">Home</a>
+            <a href="about.html" class="block py-2 text-gray-600 hover:text-primary transition">About Us</a>
+            <a href="admissions.html" class="block py-2 text-gray-600 hover:text-primary transition">Admissions</a>
+            <a href="payments.html" class="block py-2 text-primary font-medium">Payments</a>
+            <a href="results.html" class="block py-2 text-gray-600 hover:text-primary transition">Results</a>
+            <a href="contact.html" class="block py-2 text-primary font-medium">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4" data-aos="fade-up">School Payments</h1>
+            <p class="text-xl max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Make secure online payments for school fees and other charges</p>
+        </div>
+    </section>
+
+    <!-- Payment Options -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-dark" data-aos="fade-up">Payment Options</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="payment-card bg-white p-8 rounded-xl shadow-md border border-gray-100" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-primary bg-opacity-10 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="dollar-sign" class="text-primary w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-dark">School Fees</h3>
+                    <p class="text-gray-600 mb-4">Pay tuition fees for the current term or session. Fees vary by class level.</p>
+                    <a href="#school-fees" class="text-primary font-medium flex items-center">
+                        Pay Now <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                    </a>
+                </div>
+                <div class="payment-card bg-white p-8 rounded-xl shadow-md border border-gray-100" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-secondary bg-opacity-10 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="book" class="text-secondary w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-dark">Textbooks & Uniforms</h3>
+                    <p class="text-gray-600 mb-4">Purchase required textbooks, uniforms, and other school materials.</p>
+                    <a href="#materials" class="text-secondary font-medium flex items-center">
+                        Pay Now <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                    </a>
+                </div>
+                <div class="payment-card bg-white p-8 rounded-xl shadow-md border border-gray-100" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-purple-500 bg-opacity-10 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="activity" class="text-purple-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-dark">Examination Fees</h3>
+                    <p class="text-gray-600 mb-4">Pay for WAEC, NECO, JAMB and other external examination registrations.</p>
+                    <a href="#exams" class="text-purple-500 font-medium flex items-center">
+                        Pay Now <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- School Fees Payment -->
+    <section id="school-fees" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto bg-white rounded-xl shadow-md overflow-hidden" data-aos="zoom-in">
+                <div class="bg-gradient-to-r from-primary to-secondary p-6 text-white">
+                    <h2 class="text-2xl font-bold">School Fees Payment</h2>
+                    <p>Pay tuition fees securely online</p>
+                </div>
+                <form class="p-6 md:p-8">
+                    <div class="mb-6">
+                        <label for="student-id" class="block text-gray-700 mb-2">Student ID Number</label>
+                        <input type="text" id="student-id" class="form-input w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-secondary" placeholder="e.g. HHMC2023001">
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="student-name" class="block text-gray-700 mb-2">Student Full Name</label>
+                        <input type="text" id="student-name" class="form-input w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-secondary">
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label for="class" class="block text-gray-700 mb-2">Class</label>
+                            <select id="class" class="form-input w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-secondary">
+                                <option value="">Select Class</option>
+                                <option value="jss1">JSS 1</option>
+                                <option value="jss2">JSS 2</option>
+                                <option value="jss3">JSS 3</option>
+                                <option value="sss1">SSS 1</option>
+                                <option value="sss2">SSS 2</option>
+                                <option value="sss3">SSS 3</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="term" class="block text-gray-700 mb-2">Term</label>
+                            <select id="term" class="form-input w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-secondary">
+                                <option value="">Select Term</option>
+                                <option value="first">First Term</option>
+                                <option value="second">Second Term</option>
+                                <option value="third">Third Term</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="amount" class="block text-gray-700 mb-2">Amount (₦)</label>
+                        <input type="number" id="amount" class="form-input w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-secondary" placeholder="e.g. 150000">
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="payment-method" class="block text-gray-700 mb-2">Payment Method</label>
+                        <select id="payment-method" class="form-input w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-secondary">
+                            <option value="">Select Payment Method</option>
+                            <option value="card">Debit/Credit Card</option>
+                            <option value="bank">Bank Transfer</option>
+                            <option value="ussd">USSD</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary text-white px-8 py-3 rounded-lg font-medium w-full">Proceed to Payment</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fee Structure -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-dark" data-aos="fade-up">Fee Structure (2023/2024 Session)</h2>
+            <div class="overflow-x-auto">
+                <table class="min-w-full bg-white rounded-lg overflow-hidden" data-aos="fade-up">
+                    <thead class="bg-gradient-to-r from-primary to-secondary text-white">
+                        <tr>
+                            <th class="py-3 px-4 text-left">Class</th>
+                            <th class="py-3 px-4 text-right">First Term</th>
+                            <th class="py-3 px-4 text-right">Second Term</th>
+                            <th class="py-3 px-4 text-right">Third Term</th>
+                            <th class="py-3 px-4 text-right">Annual</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200">
+                        <tr>
+                            <td class="py-4 px-4">JSS 1</td>
+                            <td class="py-4 px-4 text-right">₦120,000</td>
+                            <td class="py-4 px-4 text-right">₦110,000</td>
+                            <td class="py-4 px-4 text-right">₦100,000</td>
+                            <td class="py-4 px-4 text-right font-bold">₦330,000</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-4">JSS 2</td>
+                            <td class="py-4 px-4 text-right">₦125,000</td>
+                            <td class="py-4 px-4 text-right">₦115,000</td>
+                            <td class="py-4 px-4 text-right">₦105,000</td>
+                            <td class="py-4 px-4 text-right font-bold">₦345,000</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-4">JSS 3</td>
+                            <td class="py-4 px-4 text-right">₦130,000</td>
+                            <td class="py-4 px-4 text-right">₦120,000</td>
+                            <td class="py-4 px-4 text-right">₦110,000</td>
+                            <td class="py-4 px-4 text-right font-bold">₦360,000</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-4">SSS 1</td>
+                            <td class="py-4 px-4 text-right">₦150,000</td>
+                            <td class="py-4 px-4 text-right">₦140,000</td>
+                            <td class="py-4 px-4 text-right">₦130,000</td>
+                            <td class="py-4 px-4 text-right font-bold">₦420,000</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-4">SSS 2</td>
+                            <td class="py-4 px-4 text-right">₦155,000</td>
+                            <td class="py-4 px-4 text-right">₦145,000</td>
+                            <td class="py-4 px-4 text-right">₦135,000</td>
+                            <td class="py-4 px-4 text-right font-bold">₦435,000</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-4">SSS 3</td>
+                            <td class="py-4 px-4 text-right">₦160,000</td>
+                            <td class="py-4 px-4 text-right">₦150,000</td>
+                            <td class="py-4 px-4 text-right">₦140,000</td>
+                            <td class="py-4 px-4 text-right font-bold">₦450,000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="mt-8 text-center text-gray-600" data-aos="fade-up">
+                <p>* All fees are in Nigerian Naira (₦). Additional charges may apply for boarding students.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment FAQs -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-dark" data-aos="fade-up">Payment FAQs</h2>
+            <div class="max-w-3xl mx-auto space-y-6">
+                <div class="bg-white p-6 rounded-lg shadow-md" data-aos="fade-up">
+                    <h3 class="text-xl font-bold mb-2 text-dark">What payment methods do you accept?</h3>
+                    <p class="text-gray-600">We accept debit/credit cards (Visa, Mastercard, Verve), bank transfers, and USSD payments through our secure payment gateway.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md" data-aos="
+</body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Happy Home Model College</title>
+    <meta name="description" content="Learn about Happy Home Model College's history, vision, and meet our principal.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(236,72,153,0.9) 0%, rgba(139,92,246,0.9) 100%);
+        }
+        .btn-primary {
+            background: linear-gradient(to right, #ec4899, #8b5cf6);
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -30px;
+            top: 0;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: linear-gradient(to right, #ec4899, #8b5cf6);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-secondary flex items-center justify-center text-white font-bold">HH</div>
+                <span class="text-xl font-bold text-dark">Happy Home Model College</span>
+            </a>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="text-gray-600 hover:text-primary transition">Home</a>
+                <a href="about.html" class="text-primary font-medium">About Us</a>
+                <a href="admissions.html" class="text-gray-600 hover:text-primary transition">Admissions</a>
+                <a href="payments.html" class="text-gray-600 hover:text-primary transition">Payments</a>
+                <a href="results.html" class="text-gray-600 hover:text-primary transition">Results</a>
+            </div>
+            <a href="contact.html" class="hidden md:block bg-primary text-white px-4 py-2 rounded-full hover:bg-secondary transition">Contact Us</a>
+            <button id="mobile-menu-button" class="md:hidden text-gray-600">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white py-2 px-4 shadow-lg">
+            <a href="index.html" class="block py-2 text-gray-600 hover:text-primary transition">Home</a>
+            <a href="about.html" class="block py-2 text-primary font-medium">About Us</a>
+            <a href="admissions.html" class="block py-2 text-gray-600 hover:text-primary transition">Admissions</a>
+            <a href="payments.html" class="block py-2 text-gray-600 hover:text-primary transition">Payments</a>
+            <a href="results.html" class="block py-2 text-gray-600 hover:text-primary transition">Results</a>
+            <a href="contact.html" class="block py-2 text-primary font-medium">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4" data-aos="fade-up">About Our School</h1>
+            <p class="text-xl max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Discover our rich history, vision for the future, and meet our dedicated principal.</p>
+        </div>
+    </section>
+
+    <!-- School History -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <h2 class="text-3xl font-bold mb-6 text-dark">Our History</h2>
+                    <p class="text-gray-600 mb-4">Founded in 1995, Happy Home Model College began as a small private school with just 50 students and 5 teachers. Our founder, Dr. Adebayo Johnson, envisioned a school that would provide excellent education while nurturing good character.</p>
+                    <p class="text-gray-600 mb-4">Over the years, we've grown into one of the most respected secondary schools in Nigeria, with over 1,200 students and 80 qualified teachers. Our alumni have gone on to excel in various fields both nationally and internationally.</p>
+                    <p class="text-gray-600">We've consistently maintained excellent academic records, with our students regularly scoring above national averages in WAEC and NECO examinations.</p>
+                </div>
+                <div class="md:w-1/2 md:pl-12" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="School building" class="rounded-lg shadow-xl w-full h-auto">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-dark" data-aos="fade-up">Our Journey</h2>
+            <div class="relative max-w-3xl mx-auto">
+                <div class="absolute left-1/2 w-1 h-full bg-gray-200 transform -translate-x-1/2"></div>
+                
+                <div class="mb-8 flex justify-between items-center w-full" data-aos="fade-up">
+                    <div class="order-1 w-5/12"></div>
+                    <div class="order-1 w-5/12 px-4 py-4">
+                        <h3 class="text-xl font-bold text-dark mb-2">School Founded</h3>
+                        <p class="text-gray-600">Happy Home Model College opens its doors with 50 students in temporary facilities.</p>
+                    </div>
+                </div>
+                
+                <div class="mb-8 flex justify-between items-center w-full" data-aos="fade-up" data-aos-delay="100">
+                    <div class="order-1 w-5/12 px-4 py-4 text-right">
+                        <h3 class="text-xl font-bold text-dark mb-2">Permanent Campus</h3>
+                        <p class="text-gray-600">Moved to our current 10-acre campus with modern facilities and laboratories.</p>
+                    </div>
+                    <div class="order-1 w-5/12"></div>
+                </div>
+                
+                <div class="mb-8 flex justify-between items-center w-full" data-aos="fade-up" data-aos-delay="200">
+                    <div class="order-1 w-5/12"></div>
+                    <div class="order-1 w-5/12 px-4 py-4">
+                        <h3 class="text-xl font-bold text-dark mb-2">First WAEC Distinctions</h3>
+                        <p class="text-gray-600">All 35 graduating students passed with distinctions in at least 5 subjects.</p>
+                    </div>
+                </div>
+                
+                <div class="mb-8 flex justify-between items-center w-full" data-aos="fade-up" data-aos-delay="300">
+                    <div class="order-1 w-5/12 px-4 py-4 text-right">
+                        <h3 class="text-xl font-bold text-dark mb-2">ICT Center Established</h3>
+                        <p class="text-gray-600">State-of-the-art computer lab with 50 workstations and high-speed internet.</p>
+                    </div>
+                    <div class="order-1 w-5/12"></div>
+                </div>
+                
+                <div class="flex justify-between items-center w-full" data-aos="fade-up" data-aos-delay="400">
+                    <div class="order-1 w-5/12"></div>
+                    <div class="order-1 w-5/12 px-4 py-4">
+                        <h3 class="text-xl font-bold text-dark mb-2">Current Enrollment</h3>
+                        <p class="text-gray-600">Over 1,200 students with 80 qualified teachers across junior and senior secondary.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 rounded-full bg-primary bg-opacity-10 flex items-center justify-center mr-4">
+                            <i data-feather="eye" class="text-primary"></i>
+                        </div>
+                        <h2 class="text-2xl font-bold text-dark">Our Vision</h2>
+                    </div>
+                    <p class="text-gray-600">To be the leading secondary school in Nigeria, recognized for academic excellence, character development, and innovative teaching methods that prepare students for global challenges.</p>
+                </div>
+                <div data-aos="fade-left">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 rounded-full bg-secondary bg-opacity-10 flex items-center justify-center mr-4">
+                            <i data-feather="target" class="text-secondary"></i>
+                        </div>
+                        <h2 class="text-2xl font-bold text-dark">Our Mission</h2>
+                    </div>
+                    <p class="text-gray-600">To provide quality education that develops the intellectual, physical, social, and moral capacities of our students, equipping them with knowledge, skills, and values necessary for success in higher education and life.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Principal's Message -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-10 md:mb-0" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Principal" class="rounded-lg shadow-xl w-full h-auto">
+                </div>
+                <div class="md:w-2/3 md:pl-12" data-aos="fade-left">
+                    <h2 class="text-3xl font-bold mb-6 text-dark">Message From The Principal</h2>
+                    <p class="text-gray-600 mb-4">Dear Parents and Students,</p>
+                    <p class="text-gray-600 mb-4">Welcome to Happy Home Model College, where we are committed to providing an enriching educational experience that goes beyond the classroom.</p>
+                    <p class="text-gray-600 mb-4">Our approach combines rigorous academics with character development, ensuring our students grow into well-rounded individuals ready to face the challenges of the 21st century.</p>
+                    <p class="text-gray-600 mb-4">We take pride in our dedicated staff, modern facilities, and supportive learning environment that encourages curiosity, creativity, and critical thinking.</p>
+                    <p class="text-gray-600">I invite you to explore our website and discover what makes Happy Home Model College a special place for learning and growth.</p>
+                    <div class="mt-8">
+                        <p class="font-bold text-dark">Mrs. Adeola Williams</p>
+                        <p class="text-gray-600">Principal, Happy Home Model College</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Happy Home Model College</h3>
+                    <p class="text-gray-300">Providing quality education since 1995. Our mission is to develop well-rounded, confident and responsible individuals.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-300 hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-white transition">About Us</a></li>
+                        <li><a href="admissions.html" class="text-gray-300 hover:text-white transition">Admissions</a></li>
+                        <li><a href="payments.html" class="text-gray-300 hover:text-white transition">Payments</a></li>
+                        <li><a href="results.html" class="text-gray-300 hover:text-white transition">Results</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Us</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><i data-feather="map-pin" class="mr-2 w-4 h-4"></i> 123 Education Road, Lagos, Nigeria</li>
+                        <li class="flex items-center"><i data-feather="mail" class="mr-2 w-4 h-4"></i> info@happyhome.edu.ng</li>
+                        <li class="flex items-center"><i data-feather="phone" class="mr-2 w-4 h-4"></i> +234 812 345 6789</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-primary transition">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-primary transition">
+                            <i data-feather="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-primary transition">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-primary transition">
+                            <i data-feather="youtube" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                    <div class="mt-6">
+                        <a href="https://wa.me/2348123456789" class="flex items-center text-gray-300 hover:text-white transition">
+                            <i data-feather="message-circle" class="mr-2 w-5 h-5"></i> Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Happy Home Model College. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Initialize animations
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+
+        // Feather icons
+        feather.replace();
+    </script>
+</body>
+</html>

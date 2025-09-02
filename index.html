@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Home Model College - Excellence in Education</title>
+    <meta name="description" content="Happy Home Model College offers quality secondary education in Nigeria with modern facilities and experienced teachers.">
+    <meta property="og:title" content="Happy Home Model College">
+    <meta property="og:description" content="Premier secondary school in Nigeria providing excellent education since 1995.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://happyhomemodelcollege.edu.ng">
+    <meta property="og:image" content="https://happyhomemodelcollege.edu.ng/images/og-image.jpg">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#ec4899',
+                        secondary: '#8b5cf6',
+                        dark: '#1e293b',
+                        light: '#f8fafc'
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(236,72,153,0.9) 0%, rgba(139,92,246,0.9) 100%);
+        }
+        .btn-primary {
+            background: linear-gradient(to right, #ec4899, #8b5cf6);
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-secondary flex items-center justify-center text-white font-bold">HH</div>
+                <span class="text-xl font-bold text-dark">Happy Home Model College</span>
+            </a>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="text-primary font-medium">Home</a>
+                <a href="about.html" class="text-gray-600 hover:text-primary transition">About Us</a>
+                <a href="admissions.html" class="text-gray-600 hover:text-primary transition">Admissions</a>
+                <a href="payments.html" class="text-gray-600 hover:text-primary transition">Payments</a>
+                <a href="results.html" class="text-gray-600 hover:text-primary transition">Results</a>
+            </div>
+            <a href="contact.html" class="hidden md:block bg-primary text-white px-4 py-2 rounded-full hover:bg-secondary transition">Contact Us</a>
+            <button id="mobile-menu-button" class="md:hidden text-gray-600">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white py-2 px-4 shadow-lg">
+            <a href="index.html" class="block py-2 text-primary font-medium">Home</a>
+            <a href="about.html" class="block py-2 text-gray-600 hover:text-primary transition">About Us</a>
+            <a href="admissions.html" class="block py-2 text-gray-600 hover:text-primary transition">Admissions</a>
+            <a href="payments.html" class="block py-2 text-gray-600 hover:text-primary transition">Payments</a>
+            <a href="results.html" class="block py-2 text-gray-600 hover:text-primary transition">Results</a>
+            <a href="contact.html" class="block py-2 text-primary font-medium">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20 md:py-32">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Excellence in Education</h1>
+                <p class="text-xl mb-8">Providing quality secondary education in Nigeria since 1995. Our motto: "Knowledge, Character, Excellence"</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="admissions.html" class="btn-primary text-white px-6 py-3 rounded-full text-center font-medium">Register Now</a>
+                    <a href="payments.html" class="bg-white text-primary px-6 py-3 rounded-full text-center font-medium hover:bg-gray-100 transition">Pay Fees</a>
+                </div>
+            </div>
+            <div class="md:w-1/2" data-aos="fade-left">
+                <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Students in classroom" class="rounded-lg shadow-xl w-full h-auto">
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-dark" data-aos="fade-up">Quick Access</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="feature-card bg-white p-8 rounded-xl shadow-md border border-gray-100 transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-primary bg-opacity-10 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="edit-3" class="text-primary w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-dark">Class Registration</h3>
+                    <p class="text-gray-600 mb-4">Register for classes online with our simple registration process.</p>
+                    <a href="admissions.html" class="text-primary font-medium flex items-center">
+                        Register Now <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                    </a>
+                </div>
+                <div class="feature-card bg-white p-8 rounded-xl shadow-md border border-gray-100 transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-secondary bg-opacity-10 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="credit-card" class="text-secondary w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-dark">Fee Payments</h3>
+                    <p class="text-gray-600 mb-4">Pay school fees securely online using our payment portal.</p>
+                    <a href="payments.html" class="text-secondary font-medium flex items-center">
+                        Pay Fees <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                    </a>
+                </div>
+                <div class="feature-card bg-white p-8 rounded-xl shadow-md border border-gray-100 transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-purple-500 bg-opacity-10 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="book-open" class="text-purple-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-dark">Results Portal</h3>
+                    <p class="text-gray-600 mb-4">Check your exam results securely with your student credentials.</p>
+                    <a href="results.html" class="text-purple-500 font-medium flex items-center">
+                        Check Results <i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Announcements -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-dark" data-aos="fade-up">Latest Announcements</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-md" data-aos="fade-right">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-primary bg-opacity-10 flex items-center justify-center mr-4">
+                            <i data-feather="bell" class="text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark">Resumption Date</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">The new academic session begins on September 5th, 2023. All students are expected to resume on this date.</p>
+                    <div class="text-sm text-gray-500">Posted: August 15, 2023</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md" data-aos="fade-left">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-secondary bg-opacity-10 flex items-center justify-center mr-4">
+                            <i data-feather="award" class="text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-dark">Scholarship Opportunities</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Applications are now open for the 2023 Academic Excellence Scholarship. Deadline is August 30th.</p>
+                    <div class="text-sm text-gray-500">Posted: August 10, 2023</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-16 bg-gradient-to-r from-primary to-secondary text-white">
+        <div class="container mx-auto px-4 text-center" data-aos="zoom-in">
+            <h2 class="text-3xl font-bold mb-6">Ready to Join Our Community?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Download our prospectus to learn more about our programs, facilities, and admission process.</p>
+            <a href="#" class="bg-white text-primary px-8 py-3 rounded-full font-medium inline-block hover:bg-gray-100 transition">Download Prospectus</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Happy Home Model College</h3>
+                    <p class="text-gray-300">Providing quality education since 1995. Our mission is to develop well-rounded, confident and responsible individuals.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-300 hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-white transition">About Us</a></li>
+                        <li><a href="admissions.html" class="text-gray-300 hover:text-white transition">Admissions</a></li>
+                        <li><a href="payments.html" class="text-gray-300 hover:text-white transition">Payments</a></li>
+                        <li><a href="results.html" class="text-gray-300 hover:text-white transition">Results</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Us</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><i data-feather="map-pin" class="mr-2 w-4 h-4"></i> 123 Education Road, Lagos, Nigeria</li>
+                        <li class="flex items-center"><i data-feather="mail" class="mr-2 w-4 h-4"></i> info@happyhome.edu.ng</li>
+                        <li class="flex items-center"><i data-feather="phone" class="mr-2 w-4 h-4"></i> +234 812 345 6789</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-primary transition">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-primary transition">
+                            <i data-feather="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-primary transition">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-primary transition">
+                            <i data-feather="youtube" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                    <div class="mt-6">
+                        <a href="https://wa.me/2348123456789" class="flex items-center text-gray-300 hover:text-white transition">
+                            <i data-feather="message-circle" class="mr-2 w-5 h-5"></i> Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Happy Home Model College. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Initialize animations
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+
+        // Feather icons
+        feather.replace();
+    </script>
+</body>
+</html>
